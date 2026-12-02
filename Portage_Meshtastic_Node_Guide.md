@@ -1,4 +1,4 @@
-# Connecting a Meshtastic Node to Portage - Community Guide
+# Connecting a Meshtastic® Node to Portage - Community Guide
 
 A step-by-step guide for getting your Meshtastic nodes onto your community's Portage map,
 and claiming them so they belong to your community. Written to be shared with community
@@ -102,6 +102,7 @@ A node only appears on the map once it reports a **position**.
 - If the node has **no GPS** (many indoor gateway boards do not), set a **Fixed Position** in the
   Meshtastic app (**Settings > Position > Fixed Position**) and enter its latitude and longitude.
   Without a fixed position, a GPS-less node will connect but will **not** show on the map.
+- **Keep the default broadcast settings.** Every radio nearby shares the same channel, so each packet uses airtime the whole mesh shares. Leave the Meshtastic defaults for how often the node sends its position, device telemetry and node info, and don't shorten them. Portage doesn't need faster updates.
 
 ---
 
@@ -178,3 +179,7 @@ A **community admin** can require approval before a member makes a node **Public
   markers by hand in Portage and Community Assets without any hardware.
 - Your node and map data belong to your community. Claiming and releasing nodes, and who can see
   them, stay under your community's control.
+
+## Trademarks
+
+Meshtastic® is a registered trademark of Meshtastic LLC. Meshtastic software components are released under various licenses, see [GitHub](https://github.com/meshtastic) for details. No warranty is provided - use at your own risk. Hazardscape is not affiliated with or endorsed by the Meshtastic project.
